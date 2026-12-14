@@ -27,4 +27,5 @@ New Era University
 
 ## You May Reach Me At
 
+- **LinkedIn:** [linkedin.com/in/zuriel-z-52739a456](https://www.linkedin.com/in/zuriel-z-52739a456/)
 - **Email:** [zurielzantua@gmail.com](mailto:zurielzantua@gmail.com)
